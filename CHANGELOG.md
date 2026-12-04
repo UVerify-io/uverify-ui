@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.15.0](https://github.com/UVerify-io/uverify-ui/compare/ui-v3.14.0...ui-v3.15.0) (2026-12-04)
+
+
+### Features
+
+* update commit hash for Blockforce repository ([b42a702](https://github.com/UVerify-io/uverify-ui/commit/b42a70259145612613e8e709a672c927573be609))
+
 ## [3.14.0](https://github.com/UVerify-io/uverify-ui/compare/ui-v3.13.2...ui-v3.14.0) (2026-10-23)
 
 
