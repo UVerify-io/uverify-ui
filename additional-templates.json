@@ -25,7 +25,7 @@
     "type": "repository",
     "name": "Blockforce",
     "url": "https://github.com/blockforce-ai/uverify-template-blockforce",
-    "commit": "00a74046c22efd87e7acd00b122c4104d0afc130",
+    "commit": "107425ef23fe6df1a209efe5434f5b8a25ad384e",
     "path": "src/Certificate.tsx",
     "accessTokenName": "GH_TOKEN_BLOCKFORCE"
   }
